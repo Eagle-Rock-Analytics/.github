@@ -26,5 +26,4 @@ We're committed to open science and transparency. Check out our repositories and
 
 - **Organization**: [@Eagle-Rock-Analytics](https://github.com/Eagle-Rock-Analytics)
 - **Email**: info@eaglerockanalytics.com
-- **Address**: 3669 57th St, Sacramento, CA 95820
 - **LinkedIn**: [Eagle Rock Analytics](https://www.linkedin.com/company/eagle-rock-analytics/)
